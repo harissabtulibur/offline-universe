@@ -15,8 +15,8 @@ android {
 }
 
 dependencies {
-    implementation(project(":core:common"))
-    implementation(project(":core:database"))
+    api(project(":core:common"))
+    api(project(":core:database"))
     implementation(libs.androidx.core.ktx)
     testImplementation(libs.junit)
 }

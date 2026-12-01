@@ -15,7 +15,7 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidx.core.ktx)
-    implementation(libs.kotlinx.coroutines.android)
+    api(libs.androidx.core.ktx)
+    api(libs.kotlinx.coroutines.android)
     testImplementation(libs.junit)
 }

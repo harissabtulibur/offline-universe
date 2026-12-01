@@ -1,5 +1,7 @@
 package io.github.harissabtulibur.offlineuniverse.core.common
 
+import java.util.Locale
+
 enum class ModuleRoute(
     val route: String,
     val virtualUrl: String,
@@ -52,10 +54,10 @@ object Formatters {
     fun formatBytes(bytes: Long): String {
         if (bytes < 1024L) return "$bytes B"
         val kb = bytes / 1024.0
-        if (kb < 1024.0) return String.format("%.1f KB", kb)
+        if (kb < 1024.0) return String.format(Locale.US, "%.1f KB", kb)
         val mb = kb / 1024.0
-        if (mb < 1024.0) return String.format("%.1f MB", mb)
+        if (mb < 1024.0) return String.format(Locale.US, "%.1f MB", mb)
         val gb = mb / 1024.0
-        return String.format("%.2f GB", gb)
+        return String.format(Locale.US, "%.2f GB", gb)
     }
 }

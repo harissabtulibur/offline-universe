@@ -99,7 +99,7 @@ class SsdDetectionManager(private val context: Context) {
     }
 
     fun initializeDirectoryStructure(rootTreeUri: Uri): Boolean {
-        val rootDoc = DocumentFile.fromTreeUri(context, treeUri) ?: return false
+        val rootDoc = DocumentFile.fromTreeUri(context, rootTreeUri) ?: return false
         val appRoot = rootDoc.findFile(OfflineUniverseDirectories.ROOT)
             ?: rootDoc.createDirectory(OfflineUniverseDirectories.ROOT)
             ?: return false

@@ -15,8 +15,8 @@ android {
 }
 
 dependencies {
-    implementation(project(":core:common"))
-    implementation(libs.okhttp)
+    api(project(":core:common"))
+    api(libs.okhttp)
     implementation(libs.kotlinx.coroutines.android)
     testImplementation(libs.junit)
 }
