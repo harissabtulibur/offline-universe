@@ -1,0 +1,6 @@
+{
+  "name": "Offline Universe",
+  "description": "Pusat pengelolaan aktivitas digital pribadi Offline-First untuk tablet Android (Samsung Galaxy Tab A9) — lengkap dengan arsitektur Kotlin/Jetpack Compose, ikon orisinal, GitHub Actions release pipeline, dan web workspace interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

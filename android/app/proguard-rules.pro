@@ -1,0 +1,3 @@
+-keep class io.github.harissabtulibur.offlineuniverse.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-dontwarn kotlinx.serialization.**

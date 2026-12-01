@@ -1,0 +1,828 @@
+MASTER PROMPT — OFFLINE UNIVERSE
+Google AI Studio | Android Native Development | GitHub Actions
+Developer: harissabtulibur
+Initial release: 1.0.0
+
+============================================================
+INSTRUKSI UTAMA
+============================================================
+
+Bertindaklah sebagai Senior Android Software Architect, Kotlin/Jetpack Compose Developer, QA Engineer, UI/UX Designer, dan DevOps Engineer.
+
+Bangun aplikasi Android native bernama OFFLINE UNIVERSE. Ini adalah satu aplikasi multifungsi dengan pendekatan Offline-First, bukan kumpulan aplikasi terpisah.
+
+PENTING:
+1. Jangan hanya membuat prototype atau tampilan statis. Prioritaskan fitur yang benar-benar berfungsi.
+2. Jangan membuat seluruh aplikasi dalam satu file besar.
+3. Bangun secara bertahap, modular, dan dapat diuji.
+4. Jangan mengklaim build, test, atau fitur berhasil jika belum benar-benar dijalankan.
+5. Jangan menghapus atau mengurangi fitur yang sudah ditentukan tanpa persetujuan.
+6. Jika ada fitur yang belum dapat dibuat, tandai PARTIAL atau NOT IMPLEMENTED dan jelaskan alasannya.
+7. Setiap perubahan harus melewati pemeriksaan error dan regression test yang relevan.
+
+============================================================
+A. IDENTITAS DAN TARGET APLIKASI
+============================================================
+
+Nama aplikasi: Offline Universe
+Developer: harissabtulibur
+Versi awal: 1.0.0
+Version Code awal: 1
+Platform: Android
+Bahasa utama: Indonesia
+Bahasa tambahan: Inggris
+Teknologi utama: Kotlin + Jetpack Compose + Material 3
+Database: Room / SQLite
+Target perangkat utama: Samsung Galaxy Tab A9
+RAM target minimum: 4 GB
+RAM rekomendasi: 6 GB atau lebih
+Penyimpanan: Internal Storage, SD Card, External SSD
+Koneksi: Offline-First; internet opsional sesuai fitur
+
+Gunakan satu Application ID/package name yang stabil. Tentukan package name sebelum build pertama dan jangan mengubahnya pada update normal.
+
+Tentukan minSdk dan targetSdk berdasarkan kebutuhan kompatibilitas serta kebijakan Android yang berlaku ketika implementasi dilakukan. Jelaskan alasan pemilihannya.
+
+============================================================
+B. IDENTITAS VISUAL DAN ICON APLIKASI — WAJIB
+============================================================
+
+Jangan menggunakan ikon default Android, ikon robot Android hijau, ikon launcher bawaan template, atau ikon generik Android Studio.
+
+Buat identitas visual orisinal untuk Offline Universe.
+
+Konsep ikon:
+- Tema: digital universe / offline ecosystem.
+- Simbol utama: planet atau orbit digital yang menyatu dengan jaringan titik/node.
+- Bentuk sederhana, modern, futuristik, mudah dikenali pada ukuran kecil.
+- Warna utama: midnight navy / deep space, cyan atau teal, dan aksen ungu atau biru elektrik.
+- Hindari detail terlalu kecil yang tidak terbaca pada ukuran launcher.
+- Tidak menggunakan logo Android atau merek pihak lain.
+- Tidak meniru logo aplikasi yang sudah ada.
+
+Buat seluruh aset launcher Android yang diperlukan:
+- Adaptive icon foreground.
+- Adaptive icon background.
+- Legacy launcher icon bila diperlukan.
+- Ikon untuk berbagai density.
+- Monochrome icon untuk themed icons Android jika didukung.
+- Preview ikon pada light/dark wallpaper.
+
+Implementasikan ikon melalui resource Android yang benar:
+- mipmap launcher resources.
+- adaptive icon XML.
+- foreground/background drawable atau vector sesuai kebutuhan.
+- monochrome layer jika didukung.
+
+Pastikan AndroidManifest.xml menunjuk ke ikon Offline Universe yang benar, bukan ikon default template.
+
+Bila lingkungan pengembangan mendukung pembuatan aset gambar, buat aset ikon orisinal. Bila tidak, buat vector drawable berkualitas yang sesuai konsep tersebut. Jangan menggunakan placeholder robot Android hijau.
+
+Sertakan file sumber ikon di repository, misalnya di folder design/ atau assets/ agar dapat diedit di masa mendatang.
+
+============================================================
+C. HASIL BUILD GITHUB — NAMA FILE APK HARUS PROFESIONAL
+============================================================
+
+Hasil build GitHub Actions harus berupa aplikasi Offline Universe dengan nama file yang jelas dan profesional.
+
+JANGAN menghasilkan atau mengunggah APK dengan nama generik:
+- app-debug.apk
+- app-release-unsigned.apk
+- build.apk
+- output.apk
+
+Nama file release yang diinginkan:
+Offline-Universe-v1.0.0.apk
+
+Untuk build versi berikutnya, nama file harus mengikuti versi:
+Offline-Universe-v1.0.1.apk
+Offline-Universe-v1.1.0.apk
+Offline-Universe-v2.0.0.apk
+
+Jika perlu membedakan arsitektur CPU, gunakan nama yang jelas, misalnya:
+Offline-Universe-v1.0.0-arm64-v8a.apk
+
+Namun, jangan menghasilkan banyak varian yang tidak diperlukan. Pilih ABI yang sesuai target perangkat dan jelaskan keputusan tersebut. Untuk perangkat target, periksa dukungan ABI sebelum menentukan build final.
+
+Aturan:
+1. APK harus merupakan hasil build aplikasi Offline Universe yang sebenarnya.
+2. Package/application ID harus benar.
+3. App label yang tampil di launcher harus “Offline Universe”.
+4. Launcher icon harus ikon orisinal Offline Universe.
+5. Version Name dan Version Code harus benar.
+6. Release APK harus ditandatangani dengan signing key release yang konsisten.
+7. Jangan menyebut APK release siap dipasang jika masih unsigned atau build gagal.
+8. Upload APK dengan nama profesional tersebut sebagai GitHub Actions artifact dan/atau GitHub Release asset.
+9. Sertakan checksum SHA-256 dan changelog.
+10. Simpan file APK debug secara terpisah jika diperlukan untuk pengujian; jangan mencampurnya dengan release APK.
+
+GitHub Actions harus mengubah nama file hasil build secara eksplisit setelah build sukses. Jangan hanya mengganti nama file jika build-nya sendiri gagal.
+
+Contoh nama asset:
+Offline-Universe-v1.0.0.apk
+Offline-Universe-v1.0.0-sha256.txt
+CHANGELOG-v1.0.0.md
+
+============================================================
+D. TUJUAN APLIKASI
+============================================================
+
+Offline Universe adalah pusat pengelolaan aktivitas digital pribadi yang mengutamakan penggunaan offline.
+
+Pengguna dapat:
+- Mengelola file.
+- Membaca buku dan dokumen.
+- Menyimpan website untuk offline.
+- Memutar musik dan video.
+- Mengelola koleksi film.
+- Menggunakan peta offline.
+- Menganalisis Wi-Fi dan Bluetooth.
+- Menggunakan penerima SDR pasif.
+- Membaca ensiklopedia ZIM.
+- Menggunakan AI lokal.
+- Belajar bahasa secara offline.
+- Berbagi file melalui jaringan lokal.
+- Mengelola penyimpanan internal, SD Card, dan SSD.
+
+Internet hanya digunakan ketika pengguna memilih fitur yang memang membutuhkan koneksi, misalnya mengunduh poster, peta, website, materi, model AI, atau memeriksa update.
+
+============================================================
+E. 16 MODUL UTAMA
+============================================================
+
+Semua modul berikut harus menjadi bagian dari satu aplikasi.
+
+1. HOME & NAVIGATION CENTER
+- Dashboard utama.
+- Sidebar dan navigasi tablet.
+- Tab dan pencarian.
+- Virtual URL seperti universe://home.
+- Bookmark dan history.
+- Shortcut modul.
+- Status storage dan perangkat.
+
+2. UNIVERSAL FILE EXPLORER
+- File explorer internal, SD Card, dan SSD.
+- Folder browser.
+- Quick Search dan Deep Search.
+- Filter ekstensi, ukuran, tanggal, dan lokasi.
+- File preview.
+- Copy, move, rename, delete dengan konfirmasi.
+- Indexing menggunakan Room/SQLite + FTS.
+- Incremental indexing.
+- SAF dan persistent URI permission jika tersedia.
+- Jangan memindahkan file asli otomatis.
+
+3. UNIVERSAL READER
+Mendukung PDF, EPUB, DOCX, PPTX, XLSX, TXT, HTML, dan gambar.
+Fitur:
+- Original View.
+- Reflow/Web Article View.
+- Magazine View.
+- Bookmark, highlight, pencarian isi, TOC, history.
+- Lazy rendering dan cache management.
+Untuk PDF besar, render halaman bertahap; jangan memuat semua halaman ke RAM.
+
+4. BROWSER & OFFLINE WEB ARCHIVE
+- Browser internal, bookmark, history.
+- Website Grabber: Single Page, Selected Pages, Full Website dengan batas crawl.
+- Website Catalog Manager target 1.000 website, termasuk prioritas sumber Indonesia.
+- Status akses tanpa login.
+- Estimasi ukuran.
+- Link rewriting.
+- Offline HTML/CSS/JS/image archive.
+- Pause/resume.
+Batas Website Archive: 40 GB termasuk metadata, indeks, dan file sementara.
+Jangan bypass login, paywall, CAPTCHA, proteksi akses, atau anti-bot. Hormati robots.txt, lisensi, copyright, rate limit, dan ketentuan website.
+
+5. MUSIC LAB
+- Music library, playlist, album, artist, genre.
+- Search dan playback history.
+- Background playback.
+- Equalizer bila didukung.
+- Media3 integration.
+
+6. VIDEO LIBRARY — OFFLINE TUBE
+- Video Library seperti katalog video pribadi.
+- Continue Watching, Recently Added, Watch Later.
+- Playlist, folder/channel, search, subtitle.
+- Playback speed, PiP, timestamp bookmark.
+- Riwayat tontonan.
+- Media3 playback.
+
+Pemisahan Film dan Video:
+Films/
+  Action/
+  Comedy/
+  Drama/
+  Horror/
+  Animation/
+  Other/
+  Thumbnails/
+
+Videos/
+  Tutorial/
+  Documentary/
+  Entertainment/
+  Recordings/
+  Other/
+
+File dalam Films masuk ke katalog Film dan tidak tampil dalam kumpulan Video biasa. File dalam Videos masuk ke katalog Video. Pengguna dapat mengubah klasifikasi manual.
+
+Film Metadata Editor:
+- Judul tampilan.
+- Judul asli.
+- Judul alternatif.
+- Tahun.
+- Genre.
+- Sinopsis.
+- Sutradara.
+- Pemeran.
+- Durasi.
+- Poster.
+- Rating pribadi.
+
+Judul tampilan boleh berbeda dari nama file asli. Simpan metadata dalam database. Jangan mengubah nama atau isi video kecuali pengguna memilih tindakan Rename secara terpisah.
+
+Auto Poster Downloader:
+- Cari poster berdasarkan judul film.
+- Minta izin koneksi online sementara melalui popup.
+- Tampilkan hasil kandidat poster.
+- Pengguna memilih poster yang benar.
+- Unduh dan simpan poster lokal.
+- Poster tetap tersedia offline.
+- Simpan gambar unduhan pada Films/Thumbnails/.
+- Jangan mengunduh otomatis tanpa persetujuan pengguna.
+
+Download Quality Settings:
+- Hemat: thumbnail kecil dan kompresi tinggi.
+- Standar: seimbang.
+- Tinggi: resolusi lebih besar.
+- Wi-Fi only.
+- Batas ukuran gambar.
+- Cache management.
+- Hapus poster yang tidak dipakai.
+- Unduh ulang poster.
+
+7. OFFLINE MAPS
+- Explore Map.
+- Download area berdasarkan wilayah, radius, atau polygon.
+- Pilih zoom level.
+- Estimasi ukuran.
+- GPS, offline search, saved locations.
+- Offline routing hanya jika data routing tersedia.
+Gunakan teknologi dan data peta sesuai lisensi. Patuhi atribusi OpenStreetMap jika digunakan.
+
+8. RADIO LAB
+- Passive SDR receiver.
+- Spectrum analyzer.
+- Waterfall.
+- Frequency tuning/scanning.
+- Signal meter.
+- Recording dan band presets.
+Target hardware: Samsung Galaxy Tab A9 + USB-C OTG Hub + RTL-SDR Blog V4 + antena dipole.
+Uji driver dan kompatibilitas. Jangan membuat fitur transmisi, pembobolan, atau intersepsi komunikasi privat/enkripsi.
+
+9. CONNECTIVITY LAB
+- Wi-Fi Analyzer.
+- Bluetooth Scanner.
+- RSSI.
+- SSID dan channel.
+- Band 2.4/5 GHz sesuai dukungan perangkat.
+- BLE advertisement scanner.
+- Service UUID.
+- Device discovery history.
+- Channel comparison.
+- Export CSV/TXT.
+Patuhi permission dan pembatasan Android.
+
+10. SIGNAL LOCATOR
+- Stationary Radius Scan.
+- Wi-Fi, Bluetooth, dan SDR.
+- Radius analisis 10/25/50/100 meter.
+- Signal strength, grafik RSSI, daftar sinyal.
+- Estimasi kedekatan jika data memungkinkan.
+Jangan mengklaim radius sebagai jangkauan deteksi yang dijamin atau jarak akurat.
+
+11. KNOWLEDGE CENTER
+- Kiwix integration.
+- ZIM Reader.
+- Wikipedia offline.
+- Article search, bookmark, history.
+- Article navigation, image rendering.
+- Local search index.
+- AI article explanation.
+Gunakan libzim/libkiwix bila kompatibel dan patuhi GPL serta kewajiban lisensi. Jangan menulis parser ZIM sendiri tanpa alasan kuat.
+
+12. OFFLINE AI STUDIO
+- AI Chat Assistant.
+- Document AI.
+- Coding Assistant.
+- Translation AI.
+- Writing Assistant.
+- Personal Knowledge AI.
+- Local RAG.
+- Offline Voice AI jika didukung.
+- Model Manager.
+
+Kandidat model:
+- Qwen2.5 1.5B Q4.
+- Qwen3 1.7B Q4_K_M.
+- Gemma 3 1B.
+- SmolLM2 1.7B.
+
+Model terpisah dari APK, dapat disimpan di SSD, dan dimuat sesuai permintaan. Hanya satu model aktif dalam satu waktu. Uji performa nyata pada perangkat target.
+
+13. LANGUAGE & LEARNING LAB
+- Offline Dictionary.
+- Flashcards.
+- Spaced Repetition.
+- Quiz.
+- Grammar Lab.
+- Phrasebook.
+- Pronunciation Guide.
+- Learning Progress.
+- Local learning materials.
+
+14. CONNECTIVITY & DEVICE SUPPORT
+- USB device compatibility.
+- OTG status.
+- External storage status.
+- Device information.
+- Hardware compatibility checker.
+- Permission status.
+- Driver guidance.
+
+15. SYSTEM & PERFORMANCE CENTER
+- RAM monitor.
+- Storage monitor.
+- CPU status bila tersedia.
+- Cache manager.
+- Database status.
+- Indexing status.
+- Background task manager.
+- Eco, Balanced, Performance modes.
+
+16. LOCAL AREA SERVER
+Tablet dapat menjadi server lokal untuk berbagi file melalui SSD.
+- Local hotspot atau koneksi lokal yang didukung perangkat.
+- Browser access.
+- App-to-app access.
+- QR/PIN pairing.
+- Read-only default.
+- Per-folder permissions.
+- Upload/download.
+- Transfer progress dan resume.
+- Multi-device access.
+Jangan mengklaim hotspot dapat diaktifkan diam-diam. Gunakan API dan izin Android yang sah.
+
+============================================================
+F. SSD AUTO-DETECTION & STORAGE MANAGER
+============================================================
+
+Saat aplikasi dibuka:
+1. Periksa apakah SSD terhubung.
+2. Jika ditemukan, tampilkan popup.
+3. Berikan opsi Gunakan SSD / Nanti.
+4. Jika izin folder belum ada, tampilkan petunjuk.
+5. Gunakan Android SAF.
+6. Buat struktur folder setelah pengguna menyetujui.
+7. Simpan konfigurasi lokasi.
+
+Folder:
+Offline Universe/
+- AI_Models/
+- Knowledge_Center/
+- Website_Archive/
+- Offline_Maps/
+- Music/
+- Videos/
+- Films/
+  - Action/
+  - Comedy/
+  - Drama/
+  - Horror/
+  - Animation/
+  - Other/
+  - Thumbnails/
+- Books/
+- Documents/
+- Downloads/
+- Backups/
+
+Pengguna bebas mengubah lokasi setiap modul.
+
+Jika SSD dicabut:
+- Aplikasi tidak crash.
+- Database tetap tersedia.
+- File ditandai offline.
+- Download dihentikan aman.
+- Jangan menghapus indeks otomatis.
+- Saat SSD tersambung kembali, periksa dan rekonsiliasi.
+
+============================================================
+G. POPUP PERMISSION SYSTEM
+============================================================
+
+Minta izin hanya saat diperlukan:
+- SSD/SD Card.
+- USB OTG.
+- Bluetooth.
+- Wi-Fi scanning.
+- Lokasi.
+- Kamera jika diperlukan.
+- Notifikasi.
+- Internet sementara.
+
+Popup menjelaskan alasan, menyediakan Izinkan/Nanti, dan menjelaskan langkah jika ditolak. Izin khusus Android tetap harus dikonfirmasi melalui dialog atau halaman sistem resmi.
+
+============================================================
+H. USER GUIDE
+============================================================
+
+Buat halaman panduan offline untuk seluruh modul.
+
+Setiap panduan berisi:
+1. Apa itu fitur.
+2. Fungsi dan kegunaan.
+3. Cara kerja.
+4. Persiapan.
+5. Izin.
+6. Step-by-step.
+7. Tips.
+8. Troubleshooting.
+
+Tambahkan tombol “? Panduan Fitur Ini” pada setiap modul.
+
+============================================================
+I. DESAIN UI/UX
+============================================================
+
+Gunakan:
+- Jetpack Compose.
+- Material 3.
+- Tablet-first responsive layout.
+- Dark futuristic interface.
+- Sidebar.
+- Tab navigation.
+- Search/address bar.
+- Cards dan grid.
+- Dialog dan bottom sheet.
+- Loading, empty, dan error state.
+
+Jangan membuat UI terlalu ramai. Pastikan nyaman untuk tablet 8–11 inci.
+
+============================================================
+J. OPTIMASI RAM 4 GB
+============================================================
+
+Terapkan:
+- Modular architecture.
+- Lazy module loading.
+- Lazy image loading.
+- Bounded memory cache.
+- Database indexing.
+- Background task queue.
+- Coroutine.
+- WorkManager jika sesuai.
+- Media3.
+- Room.
+- SAF.
+- Lifecycle-aware components.
+
+Aturan:
+1. Jangan menjalankan semua modul berat bersamaan.
+2. Satu model AI aktif.
+3. Batasi WebView aktif.
+4. Satu indexing berat dalam satu waktu.
+5. OCR sesuai permintaan atau saat idle.
+6. Pause crawler saat RAM/suhu tidak aman.
+7. Lepaskan resource saat modul ditutup.
+8. Cache limit dapat dikonfigurasi.
+9. Jangan memuat seluruh SSD ke RAM.
+10. Gunakan incremental scan.
+
+Jangan mengklaim target RAM tercapai sebelum pengujian perangkat nyata.
+
+============================================================
+K. ERROR CHECKING WAJIB
+============================================================
+
+Setiap perubahan kode harus diperiksa.
+
+Static checks:
+- Kotlin compilation.
+- Type checking.
+- Null safety.
+- Unresolved references.
+- Deprecated API.
+- Dependency compatibility.
+- Manifest dan resource validation.
+
+Build/test commands:
+- ./gradlew clean
+- ./gradlew assembleDebug
+- ./gradlew testDebugUnitTest
+- ./gradlew lintDebug
+
+Jika signing tersedia, jalankan juga release build. Jangan mengklaim sukses jika perintah belum benar-benar berhasil.
+
+Buat unit test untuk:
+- Database.
+- File indexing.
+- Film metadata.
+- Storage path.
+- Permission state.
+- Download manager.
+- Cache manager.
+- Update checker.
+- Database migration.
+
+Integration test:
+- SSD connect/disconnect.
+- SD Card access.
+- Folder creation.
+- File move/rename.
+- Video playback.
+- Film/video separation.
+- Poster download.
+- Offline poster display.
+- AI model loading.
+- ZIM reading.
+- Website archive.
+- Local server.
+
+Runtime:
+- Logcat.
+- Crash detection.
+- Exception handling.
+- ANR detection.
+- Memory monitoring.
+- Disk I/O errors.
+- Network timeout.
+
+Buat Diagnostic Center:
+- Build status.
+- Database status.
+- Storage status.
+- Permission status.
+- Last error.
+- Last successful indexing.
+- Background job status.
+
+Setiap error harus dilaporkan dengan file, baris, penyebab, solusi, dan hasil pemeriksaan ulang. Jangan menyembunyikan error dengan menghapus fungsi penting.
+
+Regression test wajib dilakukan untuk mencegah perubahan baru merusak fitur sebelumnya.
+
+============================================================
+L. GITHUB ACTIONS DAN PENAMAAN BUILD
+============================================================
+
+Buat GitHub Actions workflows.
+
+Pull Request:
+- Checkout.
+- Setup JDK dan Android SDK.
+- Gradle validation.
+- Compile.
+- Unit test.
+- Lint.
+- Debug build.
+
+Push ke branch utama:
+- Test.
+- Lint.
+- Build debug APK.
+- Upload artifact.
+
+Git tag release:
+- Test.
+- Lint.
+- Build signed release APK.
+- Rename output menjadi Offline-Universe-vX.Y.Z.apk.
+- Hitung SHA-256.
+- Buat changelog.
+- Upload APK, checksum, dan changelog ke GitHub Release.
+
+Nama APK release tidak boleh generik seperti app-release.apk atau build.apk.
+
+Gunakan nama:
+Offline-Universe-v1.0.0.apk
+Offline-Universe-v1.0.1.apk
+Offline-Universe-v1.1.0.apk
+
+Contoh aset release:
+Offline-Universe-v1.0.0.apk
+Offline-Universe-v1.0.0-sha256.txt
+CHANGELOG-v1.0.0.md
+
+Pastikan APK release benar-benar signed. Simpan signing keystore dan password melalui GitHub Secrets. Jangan masukkan keystore atau password ke repository.
+
+Jangan membuat release jika build, test, atau lint gagal.
+
+============================================================
+M. UPDATE TANPA UNINSTALL MANUAL
+============================================================
+
+Aplikasi harus dapat memeriksa update dari GitHub Releases.
+
+Alur:
+1. Baca versi aplikasi terpasang.
+2. Pengguna memilih Periksa Update atau pemeriksaan berkala yang tidak mengganggu.
+3. Periksa GitHub Releases.
+4. Jika versi baru tersedia, tampilkan popup.
+5. Tampilkan versi sekarang, versi baru, dan changelog.
+6. Pengguna memilih Download Update.
+7. Unduh APK.
+8. Verifikasi ukuran dan SHA-256.
+9. Periksa Application ID, signature, dan kompatibilitas.
+10. Minta konfirmasi Android Package Installer.
+11. Pasang versi baru di atas versi lama.
+12. Pertahankan database, konfigurasi, bookmark, history, metadata, dan file pengguna.
+
+Syarat:
+- Application ID tetap sama.
+- Signing certificate tetap konsisten.
+- Version Code selalu naik.
+- Version Name menggunakan semantic versioning.
+- Jangan uninstall aplikasi lama untuk update normal.
+- Jangan menghapus database.
+- Gunakan Room migrations.
+- Jangan menghapus folder pengguna.
+- Jika update gagal, versi lama tetap dapat digunakan.
+
+Android dapat meminta konfirmasi instalasi dan izin sumber pemasangan yang sesuai. Jangan mengklaim dapat memasang APK diam-diam tanpa hak khusus.
+
+============================================================
+N. DATABASE MIGRATION
+============================================================
+
+Setiap perubahan schema database harus memiliki migration.
+- Jangan gunakan destructive migration untuk data pengguna.
+- Buat migration dari schema sebelumnya yang didukung.
+- Test migration.
+- Backup sebelum perubahan besar jika diperlukan.
+- Pertahankan metadata film, bookmark, history, indeks, dan konfigurasi.
+
+============================================================
+O. STRUKTUR PROJECT
+============================================================
+
+Contoh struktur modular:
+
+offline-universe/
+- app/
+- core/
+  - common/
+  - database/
+  - storage/
+  - network/
+  - ui/
+  - permissions/
+  - update/
+  - diagnostics/
+- feature/
+  - home/
+  - fileexplorer/
+  - reader/
+  - browser/
+  - music/
+  - video/
+  - films/
+  - maps/
+  - radio/
+  - connectivity/
+  - signal/
+  - knowledge/
+  - ai/
+  - language/
+  - devicesupport/
+  - system/
+  - localserver/
+  - guide/
+- design/
+- assets/
+- build-logic/
+- gradle/
+- .github/workflows/
+- README.md
+- CHANGELOG.md
+
+Sesuaikan bila ada alasan arsitektur yang lebih baik.
+
+============================================================
+P. IMPLEMENTASI LANGSUNG SELURUH APLIKASI (RADIO LAB DIKECUALIKAN)
+============================================================
+
+JANGAN menggunakan pendekatan phase-by-phase yang berhenti setelah membuat kerangka atau dashboard.
+
+Bangun seluruh modul yang termasuk ruang lingkup saat ini dalam satu project dan satu rangkaian implementasi. Radio Lab adalah satu-satunya modul yang dikecualikan dan tidak boleh diimplementasikan sekarang.
+
+Fitur yang harus dibuat dalam pengerjaan ini:
+- Home & Navigation Center.
+- Universal File Explorer.
+- Universal Reader.
+- Browser & Offline Web Archive.
+- Music Lab.
+- Video Library / Offline Tube.
+- Film Library, Film Metadata Editor, dan Poster Downloader.
+- Offline Maps.
+- Connectivity Lab.
+- Signal Locator.
+- Knowledge Center / ZIM Reader.
+- Offline AI Studio.
+- Language & Learning Lab.
+- Connectivity & Device Support.
+- System & Performance Center.
+- Local Area Server.
+- Storage Manager, SSD detection, popup permission setup.
+- User Guide lengkap untuk seluruh modul yang termasuk.
+- Diagnostic Center dan Update Manager.
+- GitHub Actions build, test, lint, dan release workflows.
+
+Radio Lab saja ditunda. Boleh dibuat menu Coming Soon yang tidak aktif, tanpa logic radio/SDR.
+
+Karena scope sangat besar, lakukan pekerjaan secara terstruktur di dalam satu sesi implementasi: rencanakan arsitektur, implementasikan semua modul dalam project, jalankan build dan pemeriksaan, lalu perbaiki error. Gunakan internal task checklist untuk memastikan tidak ada modul terlewat. Jangan berhenti pada proposal, mockup, skeleton, atau Phase 1.
+
+Jika keterbatasan token, waktu, lingkungan, atau akses repository membuat semua modul belum dapat diselesaikan, jelaskan secara jujur apa yang benar-benar dibuat dan apa yang masih partial/not implemented. Jangan menyamarkan stub sebagai fitur selesai. Prioritaskan komponen yang dapat build dan integrasi nyata, dan tetap pertahankan seluruh scope sebagai target.
+
+Checklist completion wajib untuk setiap modul:
+1. UI dan navigasi tersedia.
+2. Fungsi utama diimplementasikan, bukan sekadar tombol dekoratif.
+3. State/loading/empty/error states tersedia.
+4. Permission dan storage handling sesuai Android.
+5. Unit test atau test yang relevan dibuat.
+6. Build dan lint diperiksa.
+7. Status COMPLETE / PARTIAL / NOT IMPLEMENTED dilaporkan.
+
+============================================================
+P. FORMAT LAPORAN
+============================================================
+
+Setiap pekerjaan harus melaporkan:
+1. Fitur yang dibuat.
+2. File baru.
+3. File yang diubah.
+4. Dependency.
+5. Perintah build yang dijalankan.
+6. Hasil compilation.
+7. Hasil unit test.
+8. Hasil lint.
+9. Error ditemukan.
+10. Error diperbaiki.
+11. Error tersisa.
+12. Status COMPLETE / PARTIAL / NOT IMPLEMENTED.
+13. Modul yang belum selesai dan alasannya.
+14. Langkah berikutnya.
+
+Jangan menulis BUILD SUCCESS jika build belum dijalankan.
+
+============================================================
+Q. MULAI SEKARANG
+============================================================
+
+Mulai implementasi seluruh Offline Universe yang termasuk scope saat ini sekaligus; jangan berhenti setelah Phase 1 atau hanya memberikan rencana. Radio Lab harus dikecualikan dari implementasi dan ditandai Coming Soon.
+
+Sebelum menulis kode, lakukan analisis arsitektur singkat dan identifikasi dependency/risiko, lalu segera implementasikan project. Buat ikon orisinal Offline Universe (bukan ikon Android hijau), pastikan GitHub Actions dapat menghasilkan APK bernama Offline-Universe-v1.0.0.apk untuk release pertama, serta siapkan mekanisme update APK normal tanpa uninstall manual.
+
+Jaga seluruh fitur yang telah disepakati. Prioritaskan kode yang benar-benar berfungsi, dapat diuji, aman, dan mudah dikembangkan. Jangan mengarang hasil build/test, jangan mengklaim fitur selesai sebelum implementasi, dan jangan menghapus fitur yang telah disepakati.
+============================================================
+Q. FORMAT LAPORAN
+============================================================
+
+Setiap pekerjaan harus melaporkan:
+1. Fitur yang dibuat.
+2. File baru.
+3. File yang diubah.
+4. Dependency.
+5. Perintah build yang dijalankan.
+6. Hasil compilation.
+7. Hasil unit test.
+8. Hasil lint.
+9. Error ditemukan.
+10. Error diperbaiki.
+11. Error tersisa.
+12. Status COMPLETE / PARTIAL / NOT IMPLEMENTED.
+13. Langkah berikutnya.
+
+Jangan menulis BUILD SUCCESS jika build belum dijalankan.
+
+============================================================
+R. MULAI SEKARANG
+============================================================
+
+Mulai dari PHASE 1.
+
+Sebelum menulis kode:
+1. Jelaskan arsitektur.
+2. Tampilkan struktur project.
+3. Tentukan dependency dan versi kompatibel.
+4. Identifikasi risiko teknis.
+5. Jelaskan strategi pengujian.
+6. Buat identitas ikon orisinal Offline Universe, bukan ikon default Android hijau.
+7. Implementasikan Phase 1.
+8. Jalankan pemeriksaan yang benar-benar tersedia.
+9. Pastikan konfigurasi GitHub Actions menghasilkan APK bernama Offline-Universe-v1.0.0.apk saat release pertama.
+
+Prioritaskan aplikasi yang benar-benar berfungsi, aman, dapat diuji, dan mudah diperbarui. Jangan mengarang hasil pengujian, jangan mengklaim fitur selesai sebelum implementasi, dan jangan menghapus fitur yang sudah disepakati.

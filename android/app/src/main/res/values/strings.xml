@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline Universe</string>
+    <string name="ssd_detected_title">Penyimpanan Eksternal SSD Terdeteksi</string>
+    <string name="ssd_detected_message">Offline Universe mendeteksi SSD terhubung. Gunakan SSD ini untuk menyimpan katalog film, arsip website, peta offline, dan model AI lokal?</string>
+    <string name="action_use_ssd">Gunakan SSD</string>
+    <string name="action_later">Nanti</string>
+    <string name="action_allow">Izinkan</string>
+    <string name="guide_button">? Panduan Fitur Ini</string>
+</resources>

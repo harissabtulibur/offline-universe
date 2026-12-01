@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline Universe</string>
+    <string name="ssd_detected_title">External SSD Detected</string>
+    <string name="ssd_detected_message">Offline Universe detected a connected SSD. Use this SSD to store your film library, web archives, offline maps, and local AI models?</string>
+    <string name="action_use_ssd">Use SSD</string>
+    <string name="action_later">Later</string>
+    <string name="action_allow">Allow</string>
+    <string name="guide_button">? Feature Guide</string>
+</resources>

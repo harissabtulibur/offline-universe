@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Offline Universe Original Icon">
+  <defs>
+    <radialGradient id="ouBgGrad" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#132247" />
+      <stop offset="55%" stop-color="#091229" />
+      <stop offset="100%" stop-color="#050914" />
+    </radialGradient>
+    <linearGradient id="ouOrbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="ouPlanetGrad" x1="20%" y1="15%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="48%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="ouCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFEFF" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle/Full-bleed Canvas -->
+  <rect width="512" height="512" rx="112" fill="url(#ouBgGrad)" />
+
+  <!-- Subtle Geometric Orbit Grid Ring -->
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#1E3A5F" stroke-width="3" stroke-dasharray="10 14" opacity="0.65" />
+
+  <!-- Primary Diagonal Orbital Ring (Back Arc) -->
+  <ellipse cx="256" cy="256" rx="172" ry="68" transform="rotate(-28 256 256)" fill="none" stroke="url(#ouOrbitGrad)" stroke-width="18" stroke-linecap="round" opacity="0.92" />
+
+  <!-- Central Digital Planet Core -->
+  <circle cx="256" cy="256" r="92" fill="url(#ouPlanetGrad)" />
+  <circle cx="256" cy="256" r="92" fill="none" stroke="#67E8F9" stroke-width="3" opacity="0.55" />
+
+  <!-- Internal Offline Mesh Geometry on Planet -->
+  <path d="M214 236 L256 204 L298 236 L282 288 L230 288 Z" fill="none" stroke="#061024" stroke-width="8" stroke-linejoin="round" opacity="0.4" />
+  <path d="M214 236 L256 256 L298 236 M256 256 L256 204 M256 256 L230 288 M256 256 L282 288" fill="none" stroke="#E0F2FE" stroke-width="5.5" stroke-linecap="round" opacity="0.88" />
+  <circle cx="256" cy="256" r="14" fill="url(#ouCoreGrad)" />
+
+  <!-- Front Orbital Highlight Arc -->
+  <path d="M 106 336 A 172 68 -28 0 0 406 176" fill="none" stroke="#67E8F9" stroke-width="18" stroke-linecap="round" />
+
+  <!-- Connected Satellite Nodes -->
+  <circle cx="118" cy="328" r="18" fill="#060B18" stroke="#22D3EE" stroke-width="8" />
+  <circle cx="394" cy="184" r="18" fill="#060B18" stroke="#818CF8" stroke-width="8" />
+  <circle cx="256" cy="80" r="14" fill="#060B18" stroke="#2DD4BF" stroke-width="7" />
+</svg>
