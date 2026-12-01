@@ -1,0 +1,490 @@
+Run gradle testDebugUnitTest --no-daemon
+  gradle testDebugUnitTest --no-daemon
+  shell: /usr/bin/bash -e {0}
+  env:
+    JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+    JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+    GRADLE_ACTION_ID: gradle/actions/setup-gradle
+    GRADLE_USER_HOME: /home/runner/.gradle
+    GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+    GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+    DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+    DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+    GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+
+Welcome to Gradle 8.10.2!
+
+Here are the highlights of this release:
+ - Support for Java 23
+ - Faster configuration cache
+ - Better configuration cache reports
+
+For more details see https://docs.gradle.org/8.10.2/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :core:diagnostics:preBuild UP-TO-DATE
+> Task :core:common:preBuild UP-TO-DATE
+> Task :core:database:preBuild UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:diagnostics:preDebugBuild UP-TO-DATE
+> Task :core:database:preDebugBuild UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :core:common:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :core:network:preBuild UP-TO-DATE
+> Task :core:network:preDebugBuild UP-TO-DATE
+> Task :core:common:writeDebugAarMetadata
+> Task :core:diagnostics:writeDebugAarMetadata
+> Task :core:storage:preBuild UP-TO-DATE
+> Task :core:permissions:preBuild UP-TO-DATE
+> Task :core:storage:preDebugBuild UP-TO-DATE
+> Task :core:database:writeDebugAarMetadata
+> Task :core:ui:preBuild UP-TO-DATE
+> Task :core:ui:preDebugBuild UP-TO-DATE
+> Task :core:permissions:preDebugBuild UP-TO-DATE
+> Task :core:permissions:writeDebugAarMetadata
+> Task :core:update:preBuild UP-TO-DATE
+> Task :core:ui:writeDebugAarMetadata
+> Task :feature:ai:preBuild UP-TO-DATE
+> Task :feature:ai:preDebugBuild UP-TO-DATE
+> Task :core:update:preDebugBuild UP-TO-DATE
+> Task :core:network:writeDebugAarMetadata
+> Task :core:storage:writeDebugAarMetadata
+> Task :feature:connectivity:preBuild UP-TO-DATE
+> Task :feature:connectivity:preDebugBuild UP-TO-DATE
+> Task :feature:browser:preBuild UP-TO-DATE
+> Task :feature:browser:preDebugBuild UP-TO-DATE
+> Task :core:update:writeDebugAarMetadata
+> Task :feature:devicesupport:preBuild UP-TO-DATE
+> Task :feature:devicesupport:preDebugBuild UP-TO-DATE
+> Task :feature:ai:writeDebugAarMetadata
+> Task :feature:browser:writeDebugAarMetadata
+> Task :feature:connectivity:writeDebugAarMetadata
+> Task :feature:fileexplorer:preBuild UP-TO-DATE
+> Task :feature:fileexplorer:preDebugBuild UP-TO-DATE
+> Task :feature:films:preBuild UP-TO-DATE
+> Task :feature:devicesupport:writeDebugAarMetadata
+> Task :feature:home:preBuild UP-TO-DATE
+> Task :feature:guide:preBuild UP-TO-DATE
+> Task :feature:films:preDebugBuild UP-TO-DATE
+> Task :feature:guide:preDebugBuild UP-TO-DATE
+> Task :feature:films:writeDebugAarMetadata
+> Task :feature:home:preDebugBuild UP-TO-DATE
+> Task :feature:knowledge:preBuild UP-TO-DATE
+> Task :feature:knowledge:preDebugBuild UP-TO-DATE
+> Task :feature:fileexplorer:writeDebugAarMetadata
+> Task :feature:language:preBuild UP-TO-DATE
+> Task :feature:language:preDebugBuild UP-TO-DATE
+> Task :feature:guide:writeDebugAarMetadata
+> Task :feature:home:writeDebugAarMetadata
+> Task :feature:localserver:preBuild UP-TO-DATE
+> Task :feature:localserver:preDebugBuild UP-TO-DATE
+> Task :feature:maps:preBuild UP-TO-DATE
+> Task :feature:maps:preDebugBuild UP-TO-DATE
+> Task :feature:knowledge:writeDebugAarMetadata
+> Task :feature:music:preBuild UP-TO-DATE
+> Task :feature:music:preDebugBuild UP-TO-DATE
+> Task :feature:language:writeDebugAarMetadata
+> Task :feature:radio:preBuild UP-TO-DATE
+> Task :feature:radio:preDebugBuild UP-TO-DATE
+> Task :feature:localserver:writeDebugAarMetadata
+> Task :feature:music:writeDebugAarMetadata
+> Task :feature:reader:preBuild UP-TO-DATE
+> Task :feature:signal:preBuild UP-TO-DATE
+> Task :feature:reader:preDebugBuild UP-TO-DATE
+> Task :feature:signal:preDebugBuild UP-TO-DATE
+> Task :feature:maps:writeDebugAarMetadata
+> Task :feature:system:preBuild UP-TO-DATE
+> Task :feature:system:preDebugBuild UP-TO-DATE
+> Task :feature:reader:writeDebugAarMetadata
+> Task :feature:video:preBuild UP-TO-DATE
+> Task :feature:radio:writeDebugAarMetadata
+> Task :feature:video:preDebugBuild UP-TO-DATE
+> Task :feature:system:writeDebugAarMetadata
+> Task :feature:signal:writeDebugAarMetadata
+> Task :feature:video:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :core:common:generateDebugResValues
+> Task :core:diagnostics:generateDebugResValues FROM-CACHE
+> Task :core:database:generateDebugResValues FROM-CACHE
+> Task :core:common:generateDebugResources
+> Task :core:diagnostics:generateDebugResources
+> Task :core:database:generateDebugResources
+> Task :core:diagnostics:packageDebugResources
+> Task :core:database:packageDebugResources
+> Task :core:common:packageDebugResources
+> Task :core:storage:generateDebugResValues FROM-CACHE
+> Task :core:permissions:generateDebugResValues FROM-CACHE
+> Task :core:network:generateDebugResValues FROM-CACHE
+> Task :core:storage:generateDebugResources FROM-CACHE
+> Task :core:permissions:generateDebugResources FROM-CACHE
+> Task :core:network:generateDebugResources FROM-CACHE
+> Task :core:storage:packageDebugResources
+> Task :core:ui:generateDebugResValues FROM-CACHE
+> Task :core:network:packageDebugResources
+> Task :core:permissions:packageDebugResources
+> Task :feature:ai:generateDebugResValues FROM-CACHE
+> Task :core:ui:generateDebugResources FROM-CACHE
+> Task :feature:ai:generateDebugResources FROM-CACHE
+> Task :core:update:generateDebugResValues FROM-CACHE
+> Task :core:update:generateDebugResources FROM-CACHE
+> Task :feature:ai:packageDebugResources
+> Task :feature:browser:generateDebugResValues FROM-CACHE
+> Task :feature:browser:generateDebugResources FROM-CACHE
+> Task :core:ui:packageDebugResources
+> Task :feature:connectivity:generateDebugResValues FROM-CACHE
+> Task :feature:connectivity:generateDebugResources FROM-CACHE
+> Task :core:update:packageDebugResources
+> Task :feature:browser:packageDebugResources
+> Task :feature:devicesupport:generateDebugResValues FROM-CACHE
+> Task :feature:fileexplorer:generateDebugResValues FROM-CACHE
+> Task :feature:fileexplorer:generateDebugResources FROM-CACHE
+> Task :feature:devicesupport:generateDebugResources FROM-CACHE
+> Task :feature:connectivity:packageDebugResources
+> Task :feature:films:generateDebugResValues FROM-CACHE
+> Task :feature:films:generateDebugResources FROM-CACHE
+> Task :feature:fileexplorer:packageDebugResources
+> Task :feature:devicesupport:packageDebugResources
+> Task :feature:guide:generateDebugResValues FROM-CACHE
+> Task :feature:home:generateDebugResValues FROM-CACHE
+> Task :feature:guide:generateDebugResources FROM-CACHE
+> Task :feature:films:packageDebugResources
+> Task :feature:home:generateDebugResources FROM-CACHE
+> Task :feature:knowledge:generateDebugResValues FROM-CACHE
+> Task :feature:knowledge:generateDebugResources FROM-CACHE
+> Task :feature:guide:packageDebugResources
+> Task :feature:home:packageDebugResources
+> Task :feature:language:generateDebugResValues FROM-CACHE
+> Task :feature:localserver:generateDebugResValues FROM-CACHE
+> Task :feature:language:generateDebugResources FROM-CACHE
+> Task :feature:knowledge:packageDebugResources
+> Task :feature:localserver:generateDebugResources FROM-CACHE
+> Task :feature:maps:generateDebugResValues FROM-CACHE
+> Task :feature:maps:generateDebugResources FROM-CACHE
+> Task :feature:language:packageDebugResources
+> Task :feature:music:generateDebugResValues FROM-CACHE
+> Task :feature:localserver:packageDebugResources
+> Task :feature:radio:generateDebugResValues FROM-CACHE
+> Task :feature:music:generateDebugResources FROM-CACHE
+> Task :feature:maps:packageDebugResources
+> Task :feature:radio:generateDebugResources FROM-CACHE
+> Task :feature:reader:generateDebugResValues FROM-CACHE
+> Task :feature:music:packageDebugResources
+> Task :feature:reader:generateDebugResources FROM-CACHE
+> Task :feature:signal:generateDebugResValues FROM-CACHE
+> Task :feature:signal:generateDebugResources FROM-CACHE
+> Task :feature:reader:packageDebugResources
+> Task :feature:radio:packageDebugResources
+> Task :feature:system:generateDebugResValues FROM-CACHE
+> Task :feature:video:generateDebugResValues FROM-CACHE
+> Task :feature:system:generateDebugResources FROM-CACHE
+> Task :feature:signal:packageDebugResources
+> Task :feature:video:generateDebugResources FROM-CACHE
+> Task :core:common:extractDeepLinksDebug
+> Task :feature:system:packageDebugResources
+> Task :feature:video:packageDebugResources
+> Task :core:database:extractDeepLinksDebug FROM-CACHE
+> Task :core:diagnostics:extractDeepLinksDebug FROM-CACHE
+> Task :core:common:processDebugManifest
+> Task :core:diagnostics:processDebugManifest
+> Task :core:database:processDebugManifest
+> Task :core:permissions:extractDeepLinksDebug FROM-CACHE
+> Task :core:network:extractDeepLinksDebug FROM-CACHE
+> Task :core:storage:extractDeepLinksDebug FROM-CACHE
+> Task :core:permissions:processDebugManifest
+> Task :core:network:processDebugManifest
+> Task :core:storage:processDebugManifest
+> Task :core:update:extractDeepLinksDebug FROM-CACHE
+> Task :feature:ai:extractDeepLinksDebug FROM-CACHE
+> Task :core:ui:extractDeepLinksDebug FROM-CACHE
+> Task :feature:ai:processDebugManifest
+> Task :core:ui:processDebugManifest
+> Task :core:update:processDebugManifest
+> Task :feature:browser:extractDeepLinksDebug FROM-CACHE
+> Task :feature:connectivity:extractDeepLinksDebug FROM-CACHE
+> Task :feature:devicesupport:extractDeepLinksDebug FROM-CACHE
+> Task :feature:browser:processDebugManifest
+> Task :feature:connectivity:processDebugManifest
+> Task :feature:devicesupport:processDebugManifest
+> Task :feature:fileexplorer:extractDeepLinksDebug FROM-CACHE
+> Task :feature:films:extractDeepLinksDebug FROM-CACHE
+> Task :feature:guide:extractDeepLinksDebug FROM-CACHE
+> Task :feature:fileexplorer:processDebugManifest
+> Task :feature:home:extractDeepLinksDebug FROM-CACHE
+> Task :feature:films:processDebugManifest
+> Task :feature:guide:processDebugManifest
+> Task :feature:language:extractDeepLinksDebug FROM-CACHE
+> Task :feature:knowledge:extractDeepLinksDebug FROM-CACHE
+> Task :feature:home:processDebugManifest
+> Task :feature:knowledge:processDebugManifest
+> Task :feature:localserver:extractDeepLinksDebug FROM-CACHE
+> Task :feature:language:processDebugManifest
+> Task :feature:maps:extractDeepLinksDebug FROM-CACHE
+> Task :feature:music:extractDeepLinksDebug FROM-CACHE
+> Task :feature:localserver:processDebugManifest
+> Task :feature:radio:extractDeepLinksDebug FROM-CACHE
+> Task :feature:music:processDebugManifest
+> Task :feature:maps:processDebugManifest
+> Task :feature:reader:extractDeepLinksDebug FROM-CACHE
+> Task :feature:signal:extractDeepLinksDebug FROM-CACHE
+> Task :feature:radio:processDebugManifest
+> Task :feature:system:extractDeepLinksDebug FROM-CACHE
+> Task :feature:signal:processDebugManifest
+> Task :feature:video:extractDeepLinksDebug FROM-CACHE
+> Task :feature:reader:processDebugManifest
+> Task :feature:system:processDebugManifest
+> Task :feature:video:processDebugManifest
+> Task :core:common:compileDebugLibraryResources
+> Task :core:diagnostics:compileDebugLibraryResources
+> Task :core:database:compileDebugLibraryResources
+> Task :core:common:parseDebugLocalResources
+> Task :core:diagnostics:parseDebugLocalResources
+> Task :core:database:parseDebugLocalResources
+> Task :core:database:generateDebugRFile
+> Task :core:diagnostics:generateDebugRFile
+> Task :core:common:generateDebugRFile
+> Task :core:permissions:compileDebugLibraryResources FROM-CACHE
+> Task :core:storage:compileDebugLibraryResources FROM-CACHE
+> Task :core:network:compileDebugLibraryResources FROM-CACHE
+> Task :core:storage:parseDebugLocalResources FROM-CACHE
+> Task :core:permissions:parseDebugLocalResources FROM-CACHE
+> Task :core:network:parseDebugLocalResources FROM-CACHE
+> Task :core:storage:generateDebugRFile
+> Task :core:permissions:generateDebugRFile
+> Task :core:update:compileDebugLibraryResources FROM-CACHE
+> Task :core:ui:compileDebugLibraryResources FROM-CACHE
+> Task :core:network:generateDebugRFile
+> Task :feature:ai:compileDebugLibraryResources FROM-CACHE
+> Task :core:ui:parseDebugLocalResources FROM-CACHE
+> Task :core:update:parseDebugLocalResources FROM-CACHE
+> Task :feature:ai:parseDebugLocalResources FROM-CACHE
+> Task :core:update:generateDebugRFile
+> Task :core:ui:generateDebugRFile
+> Task :feature:browser:compileDebugLibraryResources FROM-CACHE
+> Task :feature:connectivity:compileDebugLibraryResources FROM-CACHE
+> Task :feature:ai:generateDebugRFile
+> Task :feature:devicesupport:compileDebugLibraryResources FROM-CACHE
+> Task :feature:connectivity:parseDebugLocalResources FROM-CACHE
+> Task :feature:browser:parseDebugLocalResources FROM-CACHE
+> Task :feature:devicesupport:parseDebugLocalResources FROM-CACHE
+> Task :feature:browser:generateDebugRFile
+> Task :feature:connectivity:generateDebugRFile
+> Task :feature:devicesupport:generateDebugRFile
+> Task :feature:fileexplorer:compileDebugLibraryResources FROM-CACHE
+> Task :feature:films:compileDebugLibraryResources FROM-CACHE
+> Task :feature:guide:compileDebugLibraryResources FROM-CACHE
+> Task :feature:fileexplorer:parseDebugLocalResources FROM-CACHE
+> Task :feature:films:parseDebugLocalResources FROM-CACHE
+> Task :feature:guide:parseDebugLocalResources FROM-CACHE
+> Task :feature:fileexplorer:generateDebugRFile
+> Task :feature:films:generateDebugRFile
+> Task :feature:home:compileDebugLibraryResources FROM-CACHE
+> Task :feature:knowledge:compileDebugLibraryResources FROM-CACHE
+> Task :feature:guide:generateDebugRFile
+> Task :feature:language:compileDebugLibraryResources FROM-CACHE
+> Task :feature:home:parseDebugLocalResources FROM-CACHE
+> Task :feature:knowledge:parseDebugLocalResources FROM-CACHE
+> Task :feature:language:parseDebugLocalResources FROM-CACHE
+> Task :feature:language:generateDebugRFile
+> Task :feature:knowledge:generateDebugRFile
+> Task :feature:home:generateDebugRFile
+> Task :feature:maps:compileDebugLibraryResources FROM-CACHE
+> Task :feature:music:compileDebugLibraryResources FROM-CACHE
+> Task :feature:localserver:compileDebugLibraryResources FROM-CACHE
+> Task :feature:maps:parseDebugLocalResources FROM-CACHE
+> Task :feature:localserver:parseDebugLocalResources FROM-CACHE
+> Task :feature:music:parseDebugLocalResources FROM-CACHE
+> Task :feature:maps:generateDebugRFile
+> Task :feature:music:generateDebugRFile
+> Task :feature:localserver:generateDebugRFile
+> Task :feature:reader:compileDebugLibraryResources FROM-CACHE
+> Task :feature:radio:compileDebugLibraryResources FROM-CACHE
+> Task :feature:signal:compileDebugLibraryResources FROM-CACHE
+> Task :feature:reader:parseDebugLocalResources FROM-CACHE
+> Task :feature:radio:parseDebugLocalResources FROM-CACHE
+> Task :feature:signal:parseDebugLocalResources FROM-CACHE
+> Task :feature:radio:generateDebugRFile
+> Task :feature:reader:generateDebugRFile
+> Task :feature:system:compileDebugLibraryResources FROM-CACHE
+> Task :feature:signal:generateDebugRFile
+> Task :core:common:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:video:compileDebugLibraryResources FROM-CACHE
+> Task :feature:system:parseDebugLocalResources FROM-CACHE
+> Task :feature:video:parseDebugLocalResources FROM-CACHE
+> Task :feature:video:generateDebugRFile
+> Task :core:database:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:system:generateDebugRFile
+> Task :core:diagnostics:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:diagnostics:javaPreCompileDebug
+> Task :core:network:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:network:javaPreCompileDebug FROM-CACHE
+> Task :core:permissions:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:permissions:javaPreCompileDebug FROM-CACHE
+> Task :core:storage:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:storage:javaPreCompileDebug FROM-CACHE
+> Task :core:ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:ui:javaPreCompileDebug FROM-CACHE
+> Task :core:update:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:update:javaPreCompileDebug FROM-CACHE
+> Task :feature:ai:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:ai:javaPreCompileDebug FROM-CACHE
+> Task :feature:browser:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:browser:javaPreCompileDebug FROM-CACHE
+> Task :feature:connectivity:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:connectivity:javaPreCompileDebug FROM-CACHE
+> Task :feature:devicesupport:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:devicesupport:javaPreCompileDebug FROM-CACHE
+> Task :feature:fileexplorer:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:fileexplorer:javaPreCompileDebug FROM-CACHE
+> Task :feature:films:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:films:javaPreCompileDebug FROM-CACHE
+> Task :feature:guide:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:guide:javaPreCompileDebug FROM-CACHE
+> Task :feature:home:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:home:javaPreCompileDebug FROM-CACHE
+> Task :feature:knowledge:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:knowledge:javaPreCompileDebug FROM-CACHE
+> Task :feature:language:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:language:javaPreCompileDebug FROM-CACHE
+> Task :feature:localserver:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:localserver:javaPreCompileDebug FROM-CACHE
+> Task :feature:maps:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:maps:javaPreCompileDebug FROM-CACHE
+> Task :feature:music:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:music:javaPreCompileDebug FROM-CACHE
+> Task :feature:radio:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:radio:javaPreCompileDebug FROM-CACHE
+> Task :feature:reader:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:reader:javaPreCompileDebug FROM-CACHE
+> Task :feature:signal:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:signal:javaPreCompileDebug FROM-CACHE
+> Task :feature:system:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:system:javaPreCompileDebug FROM-CACHE
+> Task :feature:video:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:video:javaPreCompileDebug FROM-CACHE
+> Task :core:diagnostics:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:diagnostics:generateDebugUnitTestStubRFile
+> Task :core:diagnostics:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:network:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:network:generateDebugUnitTestStubRFile
+> Task :core:network:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:permissions:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:permissions:generateDebugUnitTestStubRFile
+> Task :core:database:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:database:javaPreCompileDebug
+> Task :core:permissions:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:storage:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:storage:generateDebugUnitTestStubRFile
+> Task :core:storage:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:ui:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:database:generateDebugUnitTestStubRFile
+> Task :core:database:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:update:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:update:generateDebugUnitTestStubRFile
+> Task :core:update:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:ai:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata
+> Task :feature:ai:generateDebugUnitTestStubRFile
+> Task :core:common:javaPreCompileDebug FROM-CACHE
+> Task :core:common:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:ui:generateDebugUnitTestStubRFile
+> Task :core:ui:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:common:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :app:mapDebugSourceSetPaths
+> Task :core:common:generateDebugUnitTestStubRFile
+> Task :feature:ai:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:browser:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:connectivity:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :feature:connectivity:generateDebugUnitTestStubRFile
+> Task :feature:connectivity:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:devicesupport:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:browser:generateDebugUnitTestStubRFile
+> Task :feature:browser:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:devicesupport:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:fileexplorer:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:devicesupport:generateDebugUnitTestStubRFile
+> Task :feature:films:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:films:generateDebugUnitTestStubRFile
+> Task :feature:films:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:guide:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:fileexplorer:generateDebugUnitTestStubRFile
+> Task :feature:guide:generateDebugUnitTestStubRFile
+> Task :feature:guide:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:home:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:fileexplorer:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:knowledge:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:knowledge:generateDebugUnitTestStubRFile
+> Task :feature:home:generateDebugUnitTestStubRFile
+> Task :feature:home:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:language:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:knowledge:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:localserver:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:language:generateDebugUnitTestStubRFile
+> Task :feature:localserver:generateDebugUnitTestStubRFile
+> Task :feature:language:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:maps:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:localserver:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:music:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:maps:generateDebugUnitTestStubRFile
+> Task :feature:maps:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:radio:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:radio:generateDebugUnitTestStubRFile
+> Task :feature:radio:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:reader:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:reader:generateDebugUnitTestStubRFile
+> Task :feature:reader:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:signal:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:signal:generateDebugUnitTestStubRFile
+> Task :feature:signal:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:system:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:system:generateDebugUnitTestStubRFile
+> Task :feature:music:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:system:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:video:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:music:generateDebugUnitTestStubRFile
+> Task :feature:video:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:video:generateDebugUnitTestStubRFile
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:parseDebugLocalResources
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :core:common:compileDebugKotlin
+> Task :core:common:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:common:bundleLibRuntimeToJarDebug
+> Task :core:common:bundleLibCompileToJarDebug
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :core:permissions:compileDebugKotlin
+> Task :core:permissions:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:permissions:bundleLibCompileToJarDebug
+> Task :app:processDebugResources FAILED
+> Task :core:network:compileDebugKotlin
+> Task :core:ui:compileDebugKotlin
+> Task :core:database:kspDebugKotlin
+
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796090796754.json
+FAILURE: Build failed with an exception.
+334 actionable tasks: 164 executed, 170 from cache
+
+* What went wrong:
+Execution failed for task ':app:processDebugResources'.
+> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
+   > Android resource linking failed
+     io.github.harissabtulibur.offlineuniverse.app-mergeDebugResources-56:/values/values.xml:440: error: resource attr/ Panduan Fitur Ini (aka io.github.harissabtulibur.offlineuniverse:attr/ Panduan Fitur Ini) not found.
+     io.github.harissabtulibur.offlineuniverse.app-mergeDebugResources-56:/values-en/values-en.xml:7: error: resource attr/ Feature Guide (aka io.github.harissabtulibur.offlineuniverse:attr/ Feature Guide) not found.
+     error: failed linking references.
+
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1m 44s
+Error: Process completed with exit code 1.

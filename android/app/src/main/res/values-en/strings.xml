@@ -6,5 +6,5 @@
     <string name="action_use_ssd">Use SSD</string>
     <string name="action_later">Later</string>
     <string name="action_allow">Allow</string>
-    <string name="guide_button">? Feature Guide</string>
+    <string name="guide_button">\? Feature Guide</string>
 </resources>
