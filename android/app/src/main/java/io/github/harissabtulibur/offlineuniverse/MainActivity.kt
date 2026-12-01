@@ -231,7 +231,11 @@ class MainActivity : ComponentActivity() {
                                             db.videoDao().upsert(item.copy(watchLater = !item.watchLater))
                                         }
                                     },
-                                    onEnterPip = { enterPictureInPictureMode() },
+                                    onEnterPip = {
+                                        enterPictureInPictureMode(
+                                            android.app.PictureInPictureParams.Builder().build()
+                                        )
+                                    },
                                     onOpenGuide = { guideTarget = ModuleRoute.VIDEO }
                                 )
                                 ModuleRoute.FILMS -> FilmLibraryScreen(
